@@ -1,0 +1,6 @@
+DROP TABLE IF EXISTS review;
+DROP TABLE IF EXISTS course_offerings;
+DROP TABLE IF EXISTS courses;
+DROP TABLE IF EXISTS professor;
+DROP TABLE IF EXISTS student;
+DROP TABLE IF EXISTS department;
